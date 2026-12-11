@@ -1,0 +1,41 @@
+
+/* Main application background */
+
+.stApp {
+    background-color: #7ba2dc;
+}
+
+/* Main heading */
+
+h1 {
+    color: #030a10;
+    font-weight: 700;
+}
+
+/* Metric cards */
+
+[data-testid="stMetric"] {
+    background-color: rgb(210, 144, 144);
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #E5EAF0;
+}
+
+/* Sidebar */
+
+[data-testid="stSidebar"] {
+    background-color: #142A43;
+}
+
+/* Sidebar text */
+
+[data-testid="stSidebar"] * {
+    color: white;
+}
+
+/* Buttons */
+
+.stButton > button {
+    border-radius: 8px;
+    font-weight: 600;
+}

@@ -1,0 +1,121 @@
+date,description,category,amount,payment_method
+2026-01-01,Taxi fare,Transport,8000,Cash
+2026-01-02,Clothing purchase,Shopping,133000,Mobile Money
+2026-01-05,Lunch at local restaurant,Food,16000,Mobile Money
+2026-01-07,Breakfast and tea,Food,6000,Bank Card
+2026-01-08,Market vegetables and fruit,Food,40000,Cash
+2026-01-11,Household supplies,Shopping,41000,Cash
+2026-01-12,Breakfast and tea,Food,13000,Bank Card
+2026-01-15,Groceries at supermarket,Food,98000,Mobile Money
+2026-01-16,Groceries at supermarket,Food,117000,Mobile Money
+2026-01-16,Groceries at supermarket,Food,102000,Mobile Money
+2026-01-17,Drinking water,Food,7000,Mobile Money
+2026-01-18,Haircut,Other,12000,Cash
+2026-01-19,Vehicle parking,Transport,3000,Cash
+2026-01-20,Vehicle parking,Transport,2000,Mobile Money
+2026-01-21,Market vegetables and fruit,Food,32000,Cash
+2026-01-24,Course materials,Education,19000,Cash
+2026-01-28,Printing and photocopying,Education,11000,Mobile Money
+2026-01-28,Market vegetables and fruit,Food,42000,Mobile Money
+2026-02-01,Ride-hailing trip,Transport,29000,Cash
+2026-02-02,Dinner takeaway,Food,22000,Cash
+2026-02-03,Internet data bundle,Utilities,30000,Cash
+2026-02-05,Course materials,Education,47000,Mobile Money
+2026-02-07,Boda boda fare,Transport,7000,Mobile Money
+2026-02-10,Online learning subscription,Education,32000,Mobile Money
+2026-02-11,Monthly room rent,Rent,556000,Mobile Money
+2026-02-12,Ride-hailing trip,Transport,14000,Bank Card
+2026-02-14,Internet data bundle,Utilities,61000,Cash
+2026-02-15,Monthly room rent,Rent,570000,Mobile Money
+2026-02-16,Breakfast and tea,Food,9000,Mobile Money
+2026-02-18,Dinner takeaway,Food,23000,Mobile Money
+2026-02-19,Fuel,Transport,33000,Bank Transfer
+2026-02-23,Printing and photocopying,Education,24000,Cash
+2026-02-23,UMEME electricity tokens,Utilities,36000,Cash
+2026-02-24,Monthly room rent,Rent,587000,Mobile Money
+2026-02-24,Household supplies,Shopping,49000,Mobile Money
+2026-02-25,Laundry service,Other,18000,Mobile Money
+2026-02-26,Fuel,Transport,25000,Cash
+2026-02-28,UMEME electricity tokens,Utilities,24000,Cash
+2026-03-02,Breakfast and tea,Food,7000,Cash
+2026-03-02,Pharmacy purchase,Healthcare,34000,Mobile Money
+2026-03-02,Water bill,Utilities,22000,Mobile Money
+2026-03-03,Clothing purchase,Shopping,46000,Cash
+2026-03-04,Breakfast and tea,Food,8000,Bank Transfer
+2026-03-05,Lunch at local restaurant,Food,7000,Cash
+2026-03-05,Online learning subscription,Education,52000,Mobile Money
+2026-03-08,Lunch at local restaurant,Food,8000,Mobile Money
+2026-03-09,Monthly room rent,Rent,276000,Mobile Money
+2026-03-09,Lunch at local restaurant,Food,9000,Bank Card
+2026-03-13,Vehicle parking,Transport,5000,Cash
+2026-03-15,Lunch at local restaurant,Food,17000,Bank Card
+2026-03-16,Haircut,Other,11000,Mobile Money
+2026-03-18,Clothing purchase,Shopping,59000,Mobile Money
+2026-03-18,Boda boda fare,Transport,3000,Mobile Money
+2026-03-22,Breakfast and tea,Food,6000,Cash
+2026-03-25,Ride-hailing trip,Transport,16000,Cash
+2026-03-26,UMEME electricity tokens,Utilities,53000,Cash
+2026-03-27,Sports activity,Entertainment,25000,Mobile Money
+2026-03-28,Breakfast and tea,Food,5000,Mobile Money
+2026-03-30,UMEME electricity tokens,Utilities,73000,Cash
+2026-04-01,Ride-hailing trip,Transport,35000,Bank Card
+2026-04-01,Sports activity,Entertainment,19000,Bank Transfer
+2026-04-03,UMEME electricity tokens,Utilities,20000,Cash
+2026-04-05,Breakfast and tea,Food,12000,Cash
+2026-04-07,Lunch at local restaurant,Food,27000,Cash
+2026-04-09,Monthly room rent,Rent,325000,Cash
+2026-04-14,Stationery,Education,9000,Bank Transfer
+2026-04-16,Boda boda fare,Transport,13000,Cash
+2026-04-18,Groceries at supermarket,Food,138000,Mobile Money
+2026-04-18,Monthly room rent,Rent,499000,Mobile Money
+2026-04-18,Internet data bundle,Utilities,43000,Mobile Money
+2026-04-19,Breakfast and tea,Food,7000,Bank Card
+2026-04-19,Pharmacy purchase,Healthcare,8000,Mobile Money
+2026-04-22,Fuel,Transport,80000,Cash
+2026-04-22,Groceries at supermarket,Food,85000,Bank Transfer
+2026-04-22,Monthly room rent,Rent,422000,Cash
+2026-04-22,Drinking water,Food,12000,Cash
+2026-04-27,Internet data bundle,Utilities,30000,Mobile Money
+2026-04-27,Dinner takeaway,Food,33000,Bank Transfer
+2026-04-28,Taxi fare,Transport,5000,Mobile Money
+2026-04-30,Monthly room rent,Rent,598000,Cash
+2026-04-30,Taxi fare,Transport,8000,Mobile Money
+2026-05-02,Taxi fare,Transport,6000,Cash
+2026-05-08,Ride-hailing trip,Transport,12000,Mobile Money
+2026-05-10,Vehicle parking,Transport,5000,Bank Card
+2026-05-11,Market vegetables and fruit,Food,12000,Cash
+2026-05-11,Drinking water,Food,5000,Mobile Money
+2026-05-12,Internet data bundle,Utilities,21000,Bank Card
+2026-05-14,Monthly room rent,Rent,390000,Mobile Money
+2026-05-17,Breakfast and tea,Food,13000,Cash
+2026-05-18,Boda boda fare,Transport,4000,Bank Card
+2026-05-19,Lunch at local restaurant,Food,14000,Cash
+2026-05-19,Pharmacy purchase,Healthcare,56000,Bank Card
+2026-05-21,Drinking water,Food,11000,Mobile Money
+2026-05-22,Course materials,Education,17000,Mobile Money
+2026-05-23,Airtime,Utilities,7000,Mobile Money
+2026-05-24,Dinner takeaway,Food,32000,Cash
+2026-05-24,Airtime,Utilities,22000,Bank Card
+2026-05-25,Laundry service,Other,25000,Mobile Money
+2026-05-26,Drinking water,Food,2000,Cash
+2026-05-27,Water bill,Utilities,40000,Bank Card
+2026-05-30,Clothing purchase,Shopping,122000,Mobile Money
+2026-05-30,Vehicle parking,Transport,3000,Mobile Money
+2026-05-30,Taxi fare,Transport,4000,Cash
+2026-06-05,Airtime,Utilities,17000,Mobile Money
+2026-06-06,Laundry service,Other,29000,Bank Card
+2026-06-13,Dinner takeaway,Food,18000,Mobile Money
+2026-06-13,Monthly room rent,Rent,328000,Mobile Money
+2026-06-13,Printing and photocopying,Education,24000,Mobile Money
+2026-06-15,Breakfast and tea,Food,15000,Mobile Money
+2026-06-16,Groceries at supermarket,Food,81000,Mobile Money
+2026-06-20,Ride-hailing trip,Transport,30000,Mobile Money
+2026-06-21,Breakfast and tea,Food,5000,Bank Transfer
+2026-06-21,Airtime,Utilities,19000,Mobile Money
+2026-06-22,Clinic consultation,Healthcare,45000,Bank Transfer
+2026-06-24,Phone accessories,Shopping,53000,Mobile Money
+2026-06-24,Boda boda fare,Transport,9000,Mobile Money
+2026-06-26,Clothing purchase,Shopping,119000,Cash
+2026-06-28,Monthly room rent,Rent,535000,Mobile Money
+2026-06-29,Groceries at supermarket,Food,138000,Mobile Money
+2026-06-30,Breakfast and tea,Food,10000,Mobile Money
