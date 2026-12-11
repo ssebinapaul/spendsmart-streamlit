@@ -61,6 +61,3 @@ The project uses fictional financial
 transactions for demonstration purposes.
 
 ## SSEBINA PAUL
-
-
-Your Name
